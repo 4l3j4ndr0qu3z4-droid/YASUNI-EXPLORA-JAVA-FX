@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            styleClass="raiz" stylesheets="@primera.css"
+            fx:controller="espoch.edu.ec.yasuniexplora.controlador.interfaz.PrimeraController">
+    <left>
+        <VBox styleClass="menu" spacing="4" prefWidth="200" minWidth="180">
+            <fx:define><ToggleGroup fx:id="menu"/></fx:define>
+            <Label text="YasuniExplora" styleClass="marca"/>
+            <Label text="Gestión de recorridos" styleClass="submarca"/>
+            <ToggleButton text="Tours" toggleGroup="$menu" selected="true" maxWidth="Infinity"/>
+            <ToggleButton text="Senderos" toggleGroup="$menu" maxWidth="Infinity"/>
+            <ToggleButton text="Guías" toggleGroup="$menu" maxWidth="Infinity"/>
+            <ToggleButton text="Dispositivos" toggleGroup="$menu" maxWidth="Infinity"/>
+            <ToggleButton text="Asignaciones" toggleGroup="$menu" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <BorderPane>
+            <padding><Insets topRightBottomLeft="20"/></padding>
+            <top>
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <BorderPane.margin><Insets bottom="14"/></BorderPane.margin>
+                    <Label fx:id="titulo" styleClass="titulo"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <TextField fx:id="buscar" promptText="Buscar" prefWidth="220"/>
+                    <Button fx:id="btnNuevo" text="Nuevo"/>
+                </HBox>
+            </top>
+            <center>
+                <TableView fx:id="tabla">
+                    <placeholder><Label text="No hay registros. Llena el formulario y pulsa Guardar."/></placeholder>
+                </TableView>
+            </center>
+            <right>
+                <ScrollPane fitToWidth="true" prefWidth="270" styleClass="panel">
+                    <BorderPane.margin><Insets left="14"/></BorderPane.margin>
+                    <VBox spacing="6">
+                        <padding><Insets topRightBottomLeft="14"/></padding>
+                        <Label fx:id="lbl1"/>
+                        <ComboBox fx:id="campo1" maxWidth="Infinity"/>
+                        <Label fx:id="lbl2"/>
+                        <ComboBox fx:id="campo2" maxWidth="Infinity"/>
+                        <Label fx:id="lbl3"/>
+                        <ComboBox fx:id="campo3" maxWidth="Infinity"/>
+                        <Label fx:id="lbl4"/>
+                        <ComboBox fx:id="campo4" maxWidth="Infinity"/>
+                        <Label fx:id="lbl5"/>
+                        <ComboBox fx:id="campo5" maxWidth="Infinity"/>
+                        <HBox spacing="8">
+                            <Button fx:id="btnGuardar" text="Guardar" styleClass="primario"/>
+                            <Button fx:id="btnEliminar" text="Eliminar" styleClass="peligro"/>
+                        </HBox>
+                    </VBox>
+                </ScrollPane>
+            </right>
+            <bottom>
+                <Label fx:id="estado" wrapText="true"/>
+            </bottom>
+        </BorderPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,116 @@
+.raiz {
+    -selva: #12372a;
+    -hoja: #25704f;
+    -rio: #1d6580;
+    -guacamayo: #f0b429;
+    -niebla: #f2f5f1;
+    -tinta: #172119;
+    -fx-background-color: -niebla;
+    -fx-font-size: 13px;
+    -fx-accent: -rio;
+    -fx-focus-color: -rio;
+}
+.label {
+    -fx-text-fill: -tinta;
+}
+.menu {
+    -fx-background-color: -selva;
+    -fx-padding: 24 12 24 12;
+}
+.marca {
+    -fx-text-fill: white;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+}
+.submarca {
+    -fx-text-fill: #b7d3c4;
+    -fx-padding: 0 0 20 0;
+}
+.menu .toggle-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-alignment: center-left;
+    -fx-padding: 11 14 11 14;
+    -fx-background-radius: 8;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+.menu .toggle-button:hover, .menu .toggle-button:focused {
+    -fx-background-color: #1d4d3b;
+}
+.menu .toggle-button:selected {
+    -fx-background-color: #24604a;
+    -fx-border-color: -guacamayo;
+}
+.titulo {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 28px;
+    -fx-text-fill: -selva;
+}
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.text-field, .combo-box, .date-picker {
+    -fx-pref-height: 34;
+}
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #9db3a6;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 8 16 8 16;
+    -fx-text-fill: -tinta;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #e3ede7;
+}
+.button:focused {
+    -fx-border-color: -rio;
+    -fx-border-width: 2;
+}
+.button.primario {
+    -fx-background-color: -hoja;
+    -fx-text-fill: white;
+}
+.button.primario:hover {
+    -fx-background-color: -selva;
+}
+.button.peligro {
+    -fx-text-fill: #a12b1f;
+}
+.button.peligro:hover {
+    -fx-background-color: #fbe9e7;
+}
+.panel, .panel > .viewport {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+}
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 6;
+}
+.table-view .column-header-background, .table-view .column-header, .table-view .filler {
+    -fx-background-color: #e3ede7;
+}
+.table-row-cell {
+    -fx-cell-size: 36;
+}
+.table-row-cell:hover:filled {
+    -fx-background-color: #edf5f0;
+}
+.table-row-cell:selected, .table-row-cell:selected:hover {
+    -fx-background-color: -rio;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+.error {
+    -fx-text-fill: #a12b1f;
+}
+.exito {
+    -fx-text-fill: -hoja;
+}
